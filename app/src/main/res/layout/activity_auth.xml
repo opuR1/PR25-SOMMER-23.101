@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Добро пожаловать!"
+        android:textColor="#1A1A1A"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="60dp"
+        android:fontFamily="sans-serif-medium" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Войдите, чтобы пользоваться функциями приложения"
+        android:textColor="#666666"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Вход по E-mail"
+        android:textColor="#1A1A1A"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="48dp"
+        android:fontFamily="sans-serif-medium" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="example@mail.ru"
+        android:inputType="textEmailAddress"
+        android:layout_marginTop="16dp"
+        android:padding="16dp"
+        android:background="@drawable/edit_text_bg"
+        android:textColor="#1A1A1A"
+        android:textColorHint="#CCCCCC"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Далее"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:padding="16dp"
+        android:backgroundTint="#B0B0B0"
+        android:enabled="false"
+        android:stateListAnimator="@null" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Или войдите с помощью"
+        android:textColor="#999999"
+        android:textSize="14sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="48dp" />
+
+    <Button
+        android:id="@+id/btnYandex"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Войти с Яндекс"
+        android:textColor="#1A1A1A"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        android:padding="16dp"
+        android:backgroundTint="#FFFFFF"
+        android:stateListAnimator="@null"
+        android:drawablePadding="12dp" />
+
+</LinearLayout>
